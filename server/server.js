@@ -34,7 +34,6 @@ app.post("/api/chat", async (req, res) => {
         res.json({
             reply: response.output_text,
         });
-
     } catch (error) {
         console.error("OpenAI Error:", error);
 
@@ -48,8 +47,4 @@ const PORT = process.env.PORT || 3001;
 
 app.listen(PORT, "0.0.0.0", () => {
     console.log(`CoderPro backend running on port ${PORT}`);
-});
-    console.log(
-        "CoderPro backend running on http://localhost:3001"
-    );
 });
