@@ -146,7 +146,7 @@ function App() {
 
                                     try {
                                         const response = await fetch(
-                                            "http://localhost:3001/api/chat",
+                                            "https://coderpro-api.onrender.com/api/chat",
                                             {
                                                 method: "POST",
                                                 headers: {
@@ -165,7 +165,6 @@ function App() {
                                         } else {
                                             alert(data.error || "Something went wrong.");
                                         }
-
                                     } catch (error) {
                                         console.error(error);
                                         alert("Could not connect to CoderPro backend.");
