@@ -44,7 +44,11 @@ app.post("/api/chat", async (req, res) => {
     }
 });
 
-app.listen(3001, () => {
+const PORT = process.env.PORT || 3001;
+
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`CoderPro backend running on port ${PORT}`);
+});
     console.log(
         "CoderPro backend running on http://localhost:3001"
     );
